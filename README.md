@@ -1,4 +1,6 @@
-<img width="1541" height="733" alt="image" src="https://github.com/user-attachments/assets/4f2b1e8d-a57c-4b84-a913-4eca5c3aafe8" /># Gulf Plastic Factory - Cut Waste with Data Analysis + Lean Six Sigma
+<img width="1541" height="733" alt="image" src="https://github.com/user-attachments/assets/4f2b1e8d-a57c-4b84-a913-4eca5c3aafe8" />
+
+# Gulf Plastic Factory - Cut Waste with Data Analysis + Lean Six Sigma
 
 **Estimated Saving: 21,000 SAR / month if PLC-04 Reject Rate drops from 3.94% to below 2%**
 
