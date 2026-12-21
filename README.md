@@ -4,7 +4,7 @@
 
 *As an Industrial Engineer, I applied DMAIC to find the bottleneck, not just to make charts. I connected Lean Waste (Downtime) with Six Sigma Defects (Reject Rate) to find the root cause.*
 
-![Reject Rate by Machine](reject_rate_chart.png)
+![Average Reject Rate by Machine](Reject_Rate_by_PLC.png)
 
 Your factory is working hard. But is it making all the money it should?
 
