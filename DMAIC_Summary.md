@@ -25,6 +25,15 @@ the highest among the machines in the grouped results.
    adjustments, then check samples at regular intervals. Record defect types
    and rates, and investigate promptly when results exceed the agreed limit.
 
+### Project timeline
+
+- **Week 1 (21 Dec - 27 Dec 2026):** Train all PLC-04 operators on the new jig
+  setup, 2 hours per operator.
+- **Week 2-3 (28 Dec 2026 - 10 Jan 2027):** Run the new-jig pilot on PLC-04
+  only and check the Reject Rate daily.
+- **Week 4 (11 Jan - 17 Jan 2027):** Review results. If the Reject Rate is
+  below 2%, apply the new jig to all shifts.
+
 ## Detailed Preventive Maintenance Plan for PLC-04 - Industrial Engineer Plan
 
 | Task | Frequency | Details | Who |
@@ -34,4 +43,6 @@ the highest among the machines in the grouped results.
 | Lubrication + check screws | Every 7 days | Lubricate moving parts, check screw / barrel wear, tighten bolts | Maintenance Tech |
 | Full inspection + calibration | Every 30 days | Calibrate temperature, pressure, cycle time, replace wear parts if Reject Rate > 2% | Industrial Engineer |
 
-Success Target: Reject Rate for PLC-04 from 3.94% to below 2% in 30 days. Estimated saving: 700 SAR per day = 21,000 SAR per month.
+Success Target: Reduce PLC-04 Reject Rate from 3.94% to below 2% by 17 Jan 2027. Estimated saving: 700 SAR per day = 21,000 SAR per month.
+
+Project owner: Production Engineer, Review date: 18 Jan 2027
