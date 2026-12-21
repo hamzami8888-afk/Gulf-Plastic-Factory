@@ -1,4 +1,8 @@
-# Gulf Plastic Factory - Cut Waste with Data Analysis + Lean Six Sigma
+<img width="1541" height="733" alt="image" src="https://github.com/user-attachments/assets/4f2b1e8d-a57c-4b84-a913-4eca5c3aafe8" /># Gulf Plastic Factory - Cut Waste with Data Analysis + Lean Six Sigma
+
+**Role: Industrial Engineer | Lean Six Sigma Project**
+
+*As an Industrial Engineer, I applied DMAIC to find the bottleneck, not just to make charts. I connected Lean Waste (Downtime) with Six Sigma Defects (Reject Rate) to find the root cause.*
 
 Your factory is working hard. But is it making all the money it should?
 
