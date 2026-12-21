@@ -24,3 +24,14 @@ the highest among the machines in the grouped results.
 3. **Quality checks for PLC-04:** Inspect first-off pieces after startup or
    adjustments, then check samples at regular intervals. Record defect types
    and rates, and investigate promptly when results exceed the agreed limit.
+
+## Detailed Preventive Maintenance Plan for PLC-04 - Industrial Engineer Plan
+
+| Task | Frequency | Details | Who |
+| :--- | :--- | :--- | :--- |
+| Check first 5 pieces after startup | Every shift start | Measure dimensions, check for flash / short shot, stop if 2 pieces defective | Operator |
+| Clean mold + check cooling | Daily | Clean mold surface, check cooling water flow, remove plastic residue | Operator |
+| Lubrication + check screws | Every 7 days | Lubricate moving parts, check screw / barrel wear, tighten bolts | Maintenance Tech |
+| Full inspection + calibration | Every 30 days | Calibrate temperature, pressure, cycle time, replace wear parts if Reject Rate > 2% | Industrial Engineer |
+
+Success Target: Reject Rate for PLC-04 from 3.94% to below 2% in 30 days. Estimated saving: 700 SAR per day = 21,000 SAR per month.

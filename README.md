@@ -39,3 +39,14 @@ Python, Pandas, VS Code, GitHub Copilot
 - After startup: Check the first 5 pieces.
 - Weekly: Conduct a 5S audit.
 - Success measure: PLC-04 Reject Rate drops below 2%.
+
+## Detailed Preventive Maintenance Plan for PLC-04 - Industrial Engineer Plan
+
+| Task | Frequency | Details | Who |
+| :--- | :--- | :--- | :--- |
+| Check first 5 pieces after startup | Every shift start | Measure dimensions, check for flash / short shot, stop if 2 pieces defective | Operator |
+| Clean mold + check cooling | Daily | Clean mold surface, check cooling water flow, remove plastic residue | Operator |
+| Lubrication + check screws | Every 7 days | Lubricate moving parts, check screw / barrel wear, tighten bolts | Maintenance Tech |
+| Full inspection + calibration | Every 30 days | Calibrate temperature, pressure, cycle time, replace wear parts if Reject Rate > 2% | Industrial Engineer |
+
+Success Target: Reject Rate for PLC-04 from 3.94% to below 2% in 30 days. Estimated saving: 700 SAR per day = 21,000 SAR per month.
