@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "GulfPlastic"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7bb1126d-a2cd-4a3b-b429-f0c41e4aad2f"
+  }
+}
