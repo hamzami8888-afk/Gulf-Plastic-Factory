@@ -1,0 +1,28 @@
+# Gulf Plastic Factory - Cut Waste with Data Analysis + Lean Six Sigma
+
+Your factory is working hard. But is it making all the money it should?
+
+In most factories in the Gulf, material is bought but not used well. Machines run but stop a lot. Products are made, then thrown away because of quality.
+
+This project uses Data Analysis + DMAIC + Six Sigma + 5S to find where the money goes.
+
+## The Problem - Define
+A Gulf plastic factory with 4 injection machines loses money every day from defects and downtime.
+
+## The Data - Measure
+File: Gulf_Plastic_Factory.csv, 4 machines: PLC-01, PLC-02, PLC-03, PLC-04
+KPIs: Reject_Rate, Target_Achievement, Downtime_Hours
+
+## The Findings - Analyze
+PLC-01 Reject 1.89% Downtime 3.17 min
+PLC-02 Reject 2.81% Downtime 6.42 min
+PLC-03 Reject 1.27% Downtime 3.08 min
+PLC-04 Reject 3.94% Downtime 8.54 min - Bottleneck, 556 defects, 1390 SAR cost in one day
+
+## The Solution - Improve
+1. 5S for Warehouse
+2. Preventive Maintenance for PLC-04
+3. Quality Checks for PLC-04
+
+## Tools
+Python, Pandas, VS Code, GitHub Copilot
