@@ -26,3 +26,5 @@ PLC-04 Reject 3.94% Downtime 8.54 min - Bottleneck, 556 defects, 1390 SAR cost i
 
 ## Tools
 Python, Pandas, VS Code, GitHub Copilot
+
+![Reject Rate by Machine](reject_rate_chart.png)
