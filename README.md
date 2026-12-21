@@ -8,6 +8,10 @@
 
 PLC-04 also loses 205 min per day = 410 pieces lost = 2,050 SAR lost. Evening shift is worst. See full analysis in [DOWNTIME_ANALYSIS.md](DOWNTIME_ANALYSIS.md).
 
+## Third Project: Shift Performance Analysis
+
+Evening shift loses most money: 2,870 SAR per day. Morning has worst quality with 446 defects. Night is best. See full analysis in [SHIFT_ANALYSIS.md](SHIFT_ANALYSIS.md).
+
 **Role: Industrial Engineer | Lean Six Sigma Project**
 
 *As an Industrial Engineer, I applied DMAIC to find the bottleneck, not just to make charts. I connected Lean Waste (Downtime) with Six Sigma Defects (Reject Rate) to find the root cause.*
