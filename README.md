@@ -4,6 +4,10 @@
 
 **Estimated Saving: 21,000 SAR / month if PLC-04 Reject Rate drops from 3.94% to below 2%**
 
+## Second Project: Downtime Analysis
+
+PLC-04 also loses 205 min per day = 410 pieces lost = 2,050 SAR lost. Evening shift is worst. See full analysis in [DOWNTIME_ANALYSIS.md](DOWNTIME_ANALYSIS.md).
+
 **Role: Industrial Engineer | Lean Six Sigma Project**
 
 *As an Industrial Engineer, I applied DMAIC to find the bottleneck, not just to make charts. I connected Lean Waste (Downtime) with Six Sigma Defects (Reject Rate) to find the root cause.*
