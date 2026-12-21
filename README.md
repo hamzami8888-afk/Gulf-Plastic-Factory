@@ -4,6 +4,8 @@
 
 *As an Industrial Engineer, I applied DMAIC to find the bottleneck, not just to make charts. I connected Lean Waste (Downtime) with Six Sigma Defects (Reject Rate) to find the root cause.*
 
+![Reject Rate by Machine](reject_rate_chart.png)
+
 Your factory is working hard. But is it making all the money it should?
 
 In most factories in the Gulf, material is bought but not used well. Machines run but stop a lot. Products are made, then thrown away because of quality.
@@ -30,5 +32,3 @@ PLC-04 Reject 3.94% Downtime 8.54 min - Bottleneck, 556 defects, 1390 SAR cost i
 
 ## Tools
 Python, Pandas, VS Code, GitHub Copilot
-
-![Reject Rate by Machine](reject_rate_chart.png)
